@@ -1,0 +1,26 @@
+{
+  "name": "Modules.Launcher",
+  "rootNamespace": "Modules.Launcher",
+  "references": [
+    "Application",
+    "Domain",
+    "Infrastructure",
+    "Infrastructure.Constants",
+    "Infrastructure.Events",
+    "Infrastructure.Utils",
+    "UniTask",
+    "VContainer",
+    "Presentation.Abstractions",
+    "CommonUI"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
+

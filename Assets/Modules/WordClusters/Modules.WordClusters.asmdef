@@ -1,0 +1,26 @@
+{
+  "name": "Modules.WordClusters",
+  "rootNamespace": "Modules.WordClusters",
+  "references": [
+    "Domain",
+    "Application",
+    "Infrastructure",
+    "Infrastructure.Constants",
+    "Infrastructure.Events",
+    "Infrastructure.Utils",
+    "CommonUI",
+    "UniTask",
+    "VContainer",
+    "Presentation.Abstractions"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
+

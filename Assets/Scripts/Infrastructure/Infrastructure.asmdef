@@ -1,0 +1,21 @@
+{
+  "name": "Infrastructure",
+  "rootNamespace": "Infrastructure",
+  "references": [
+    "Domain",
+    "UniTask",
+    "VContainer",
+    "Infrastructure.Constants",
+    "Infrastructure.Utils"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
+

@@ -1,0 +1,27 @@
+{
+  "name": "Composition.Installers",
+  "rootNamespace": "Composition.Installers",
+  "references": [
+    "Domain",
+    "Application",
+    "Infrastructure",
+    "Infrastructure.Constants",
+    "Infrastructure.UI",
+    "Infrastructure.Events",
+    "Infrastructure.Utils",
+    "Presentation.Abstractions",
+    "VContainer",
+    "UniTask"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
+
+

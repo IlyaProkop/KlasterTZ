@@ -1,0 +1,25 @@
+{
+    "name": "Presentation",
+    "rootNamespace": "Presentation",
+    "references": [
+        "Application",
+        "Domain",
+        "Infrastructure",
+        "Infrastructure.Events",
+        "Composition.Installers",
+        "VContainer",
+        "UniTask",
+        "Presentation.Abstractions",
+        "Modules.WordClusters",
+        "Modules.Launcher"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
